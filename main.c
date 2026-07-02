@@ -3,10 +3,17 @@
 #include <time.h>
 
 int main(void) {
+    char name[50];
     int heads = 0;
     int tails = 0;
 
     srand((unsigned int)time(NULL));
+
+    printf("Who are you?\n");
+    printf("> ");
+    scanf("%49s", name);
+
+    printf("Hello, %s!\n", name);
 
     printf("Tossing a coin...\n");
 
